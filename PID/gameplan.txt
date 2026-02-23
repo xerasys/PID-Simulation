@@ -1,0 +1,28 @@
+P = 1.5
+I = 3.1
+D = 0
+
+Gain = 0.5
+Tc = 1.7
+Delay 0.4
+
+Setpoint 35
+
+
+P = 1.1
+
+Sluggish
+
+Gain = 0.1
+
+Change Gains to
+
+P = 3
+
+I = 1.5
+
+Fails
+
+Gain back to 0.5
+
+Oops
